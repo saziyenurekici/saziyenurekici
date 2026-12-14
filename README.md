@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,45:31105F,100:0877C9&height=220&section=header&text=Şaziye%20Nur%20Ekici&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Bilgisayar%20Programcılığı%20Öğrencisi&descAlignY=58&descSize=18" alt="Şaziye Nur Ekici" width="100%"></p>
+<p align="center"><img src="./nur-banner.svg" alt="Şaziye Nur Ekici · Bilgisayar Programcılığı Öğrencisi" width="100%"></p>
 <h3 align="center">Her satır kod, yeni bir keşif.</h3>
 <p align="center">Yazılım ve oyun tasarımı yolculuğumda yeni şeyler öğreniyor, fikirleri projelere dönüştürmeyi keşfediyorum.</p>
 <p align="center">
